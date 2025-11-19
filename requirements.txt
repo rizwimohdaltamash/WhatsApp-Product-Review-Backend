@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=1.4
+psycopg2-binary
+python-dotenv
+pydantic
+pydantic-settings
+twilio
+python-multipart
+redis
